@@ -26,6 +26,6 @@ Signer et déployer l'application sur le Google Play Store
 [Mineure] Les améliorations sont forcément liée à une recette mais peuvent en affecter d'autres ou la progression globale au lieu d'avoir des améliorations globales et des améliorations internes à chaque recette
 
 ## Captures d'écran
-
-![Ecran princial](https://github.com/user-attachments/assets/ff4788bd-569d-4293-ad13-c64a46809371)
-![Ecran d'achat](https://github.com/user-attachments/assets/7d0cdcb8-15c3-45be-894b-4af126b0aa04)
+Ecran principal                                                                                    |  Ecran d'achat
+:------------------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------------------------------:
+![](https://github.com/user-attachments/assets/7d0cdcb8-15c3-45be-894b-4af126b0aa04) | ![](https://github.com/user-attachments/assets/ff4788bd-569d-4293-ad13-c64a46809371) 
