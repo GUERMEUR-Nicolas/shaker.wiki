@@ -22,7 +22,9 @@ Résoudre les problèmes et implémenter les améliorations déterminées durant
 Signer et déployer l'application sur le Google Play Store
 
 ## Modifications par rapport au plan initial
-La barre latérale des recettes montre pour l'instant l'intégralité des recettes indépendamment de si elles sont quasiment achetable ou non
+[Mineure] La barre latérale des recettes montre l'intégralité des recettes au lieu d'en dissimuler une partie selon si elles sont quasiment achetable ou non
+[Mineure] Les améliorations sont forcément liée à une recette mais peuvent en affecter d'autres ou la progression globale au lieu d'avoir des améliorations globales et des améliorations internes à chaque recette
+
 ## Captures d'écran
 
 ![Ecran princial](https://github.com/user-attachments/assets/ff4788bd-569d-4293-ad13-c64a46809371)
