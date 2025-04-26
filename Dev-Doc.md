@@ -16,6 +16,7 @@ Attributes
 | ScalingCost		 | `cost`	     | See `ScalingCost` |
 | MutableList\<Upgrade\> | `upgrades`	     | List of upgrades of the recipe |
 | Boolean		 | `isDiscovered`    | Wether the recipe has been discovered or not |
+
 The cost isn't necessary as there is a system to calculate it based on the id.
 
 ## ScalingCost
@@ -43,7 +44,9 @@ Important Member Functions
 Important functions
 | ReturnType | Name	     | Purpose |
 | :--------: | :-----------: | :-----: |
-| String     | conwayGuyName | Uses the [Conway-Guy](https://en.wikipedia.org/wiki/Names_of_large_numbers#Extensions_of_the_standard_dictionary_numbers) naming scheme for arbitrarily big number names |
+| String     | conwayGuyName | Uses the [Conway-Guy](https://en.wikipedia.org/wiki/
+
+Names_of_large_numbers#Extensions_of_the_standard_dictionary_numbers) naming scheme for arbitrarily big number names |
 
 ## Upgrade
 Attributes
