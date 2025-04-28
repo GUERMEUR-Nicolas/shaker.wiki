@@ -106,4 +106,4 @@ Attributes
 Attributes
 | Type		     | Name	     | Purpose |
 | :----------------: | :-----------: | :-----: |
-| Map<Pair<Int, Int>, Int> | `map' | Contains how many of an upgrade on a key : ID of a recipe, local ID of the upgrade you currently have|
+| Map<Pair<Int, Int>, Int> | `map` | Contains how many of an upgrade on a key : ID of a recipe, local ID of the upgrade you currently have|
