@@ -44,7 +44,7 @@ Important Member Functions
 Important functions
 | ReturnType | Name	     | Purpose |
 | :--------: | :-----------: | :-----: |
-| String     | conwayGuyName | Uses the [Conway-Guy](https://en.wikipedia.org/wiki/
+| String     | conwayGuyName | Uses the [Conway-Guy](https://en.wikipedia.org/wiki/)
 
 Names_of_large_numbers#Extensions_of_the_standard_dictionary_numbers) naming scheme for arbitrarily big number names |
 
@@ -78,3 +78,32 @@ Member Functions
 | Float	     | `decrease`	    | Used to decrease the cost of a recipe |
 | Float	     | `increase`	    | Used to increase the cost of a recipe, or increase the value of the shake |
 | String     | `getDynamicDescription` | Can dynamically include another recipe's name in the description |
+
+# States
+## Advancement State
+Attributes
+| Type		     | Name	     | Purpose |
+| :----------------: | :-----------: | :-----: |
+| Map<String, Boolean>   | `map`	     | Contains custom keys absent, true or false to track global progress |
+
+## Money State
+Attributes
+| Type		     | Name	     | Purpose |
+| :----------------: | :-----------: | :-----: |
+| ScalingInt   | `current` | Current money |
+| ScalingInt   | `previous` | Money before the increment, to animate properly the incrementation |
+| ScalingInt   | `perSecond` | How much money you are generating per cycle |
+| ScalingInt   | `perShake` | How much money you are generating per shake |
+
+## Recipe State
+Attributes
+| Type		     | Name	     | Purpose |
+| :----------------: | :-----------: | :-----: |
+| Map<Int, Long>   | `map`	     | Contains for eache recipe ID the amount owned, as a Long |
+| Int   | `mountDiscovered` | How many recipes you have discovered currently, you discover them as you get closer to being able to buy them |
+
+## Upgrade State
+Attributes
+| Type		     | Name	     | Purpose |
+| :----------------: | :-----------: | :-----: |
+| Map<Pair<Int, Int>, Int> | `map' | Contains how many of an upgrade on a key : ID of a recipe, local ID of the upgrade you currently have|
