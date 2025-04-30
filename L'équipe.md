@@ -1,0 +1,5 @@
+| | Florentin | Nicolas |
+| :--------------------: | :---------------: | :-----: |
+| Expérience initiale	 | Différentes expériences de développement Unity, nottament de plusieurs applications mobiles, dont certaines spécifiquement concue pour le mobile. Différentes expériences en développement Java. Différentes expériences sur de l'informatique embarqué, gestion de capteurs en arduino | Nico |
+| Contributions	 | Première itération sur les fonctionnalités : les recettes, les achats, la production, persistance des données... Deuxième itération sur l'interface, création de l'interface d'achat des améliorations, mise à  jour graphique de la page de recettes	     | Nico |
+| Autocritiques | L'investissement temporel pour la publication sur le play store était vraiment rentable pour tous les retour. Malgré une bonne communication entre nous deux, nous avons travaillé de manière un peu trop indépendant et ne nous sommes pas formés mutuellement immédiatement sur les fonctionnalités développés par l'autre. | Nico |
