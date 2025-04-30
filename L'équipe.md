@@ -1,5 +1,3 @@
-td{text-align: center; vertical-align: middle;}
-
 <table>
  <thead>
   <tr>
